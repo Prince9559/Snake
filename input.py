@@ -1,0 +1,9 @@
+# a=input("Enter the name :")
+# print("My Name is :",a)
+
+x=input("Enter first number :")
+y=input("Enter Second Number :")
+
+print(x+y)
+
+print(int(x)+int(y))
